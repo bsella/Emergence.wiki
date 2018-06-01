@@ -2,7 +2,7 @@ Nodes are the main elements used to build diagrams representing functions.
 
 To insert a node in the workspace, simply drag and drop it from the toolbox. You can also find them in the `insert` menu.
 
-To connect a node to another, simply drag the one socket of the node and drop it on the other one. Note : to cannot connect a node to an output node or to itself.
+To connect a node to another, simply drag a socket of the node and drop it on the other one. Note : to cannot connect a node to an output node or to itself.
 
 To delete a connection between two nodes, right-click on the node and chose `disconnect` from the menu.
 
