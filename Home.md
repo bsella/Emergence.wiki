@@ -1,0 +1,2 @@
+## Welcome to the Emergence wiki!
+Emergence is a program developed using Qt5, allowing the user to create images using nodes by providing an interactive GUI. These nodes can represent functions and can return data of several types : like real/complex numbers and colors.
