@@ -1,8 +1,6 @@
 # Here is simply how to use Emergence.
 
-Until now, you cannot connect the nodes in a form of a cycle : This causes an infinite loop, Qt's watchdogs will terminate the program and cause a segfault. So please avoid creating cycles.
-
-To insert a node, you can insert one using the `insert` menu, which will put a new node in the center of the workspace. You can also drag and drop a node from the toolbox on the left.
+To insert a node, you can use the `insert` menu, which will put a new node in the center of the workspace. You can also drag and drop a node from the toolbox on the left.
 
 During the initialization of Emergence, 3 nodes are put in the workspace for new users to discover the dynamics of the nodes and their sockets and how to use them. Try dragging the round socket of the square node on the right and drop it on the `X` node for example. You'll see a miniature of the result printed on the square which is a horizontal gray-scale gradient.
 
