@@ -10,6 +10,6 @@ At first, `eval` was a pure virtual function implemented in each Node subclass, 
 This method could only reduce the rendering time for graphs composed of mostly constant nodes, otherwise the rendering time could even be increased in some cases.
 A pure virtual kernel was added later for each node defining only it's behavior to reduce code redundancy.
 
-**[[opti2](https://github.com/elirovi/Emergence/commit/dc7a71c395ef6c7d865f56af4c0b5d592cb1b0f4)]** Node can be constant. Constant nodes return there cache memory directly instead of recalculating it's value. Node having only constant parameters are constant. The first optimization is undone.
+**[[opti2](https://github.com/elirovi/Emergence/commit/dc7a71c395ef6c7d865f56af4c0b5d592cb1b0f4)]** Node can be constant. Constant nodes return their cache memory directly instead of recalculating its value. Node having only constant parameters are constant. The first optimization is undone.
 
-**[[opti3](https://github.com/elirovi/Emergence/commit/2975822595abcec60741160d3c39dd56c01bfc89)]** Each pixel has an id. The value of each node is evaluated one time per pixel according to it's id.
+**[[opti3](https://github.com/elirovi/Emergence/commit/2975822595abcec60741160d3c39dd56c01bfc89)]** Each pixel has an id. The value of each node is evaluated one time per pixel according to its id.
