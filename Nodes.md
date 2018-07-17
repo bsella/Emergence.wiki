@@ -49,7 +49,7 @@ These nodes take 3 parameters which are converted to real numbers between 0 and 
 * ## Complex numbers : ![Complex Numbers](https://i.imgur.com/ZIxZCDE.png)
 The complex number node takes exactly 2 parameters and return a complex number. These parameters are preferred to be real numbers.
 
-In Emergence, complex numbers are converted to colors using there angle and magnitude. The angle [-pi; pi] is interpolated to [0; 1] and used as Hue. The magnitude is clamped between 0 and 1 and used as Value.
+In Emergence, complex numbers are converted to colors using their angle and magnitude. The angle [-pi; pi] is interpolated to [0; 1] and used as Hue. The magnitude is clamped between 0 and 1 and used as Value.
 This idea was inspired by a [3blue1brown video](https://www.youtube.com/watch?v=b7FxPsqfkOY).
 * ## Image : ![bmp](https://i.imgur.com/vpVIoUK.png)
 This node takes two parameters and return the color of the corresponding pixel of a bitmap image chosen by the user.
